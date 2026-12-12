@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Data and generated files
+data/
+outputs/
+reports/
+
+# Storage
+backend/storage/*
+!backend/storage/.gitkeep
+
+# OS and IDE
+.DS_Store
+.idea/
+.vscode/
